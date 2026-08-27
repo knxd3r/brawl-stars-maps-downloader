@@ -8,7 +8,6 @@ from urllib.error import HTTPError, URLError
 API_URL = "https://api.brawlapi.com/v1/maps"
 OUTPUT_DIR = Path(__file__).resolve().parent / "maps"
 
-# Ровно те режимы, которые нужны для твоего генератора.
 MODES = {
     "Gem Grab": "gem_grab",
     "Bounty": "bounty",
@@ -114,7 +113,6 @@ def main():
 
         if image_url:
             try:
-                # Уже скачанное не качаем повторно.
                 if not path.exists() or path.stat().st_size < 100:
                     download_file(image_url, path)
                 counters[folder] += 1
