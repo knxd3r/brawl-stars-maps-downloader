@@ -1,11 +1,7 @@
 Brawl Stats — загрузчик карт
 
-1. Положи download_maps.py рядом с server.py.
-2. Запусти:
+Запусти:
    python download_maps.py
-
-Или просто дважды кликни:
-   DOWNLOAD_MAPS.bat
 
 Скрипт скачивает все карты из API BrawlAPI, которые относятся к:
 - Gem Grab
